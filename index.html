@@ -77,7 +77,7 @@ var CATS=Object.keys(SITES);
 function $(i){return document.getElementById(i)}
 function save(){localStorage.setItem(KEY,JSON.stringify(HIST))}
 var CUR=null,Q='';
-$('tot').textContent=CATS.reduce(function(m,c){return m+SITES[c].length},0);
+// 站数已写入副标题
 $('chips').innerHTML=CATS.map(function(c){
  return '<button class="chip" data-c="'+c+'" onclick="pick(\''+c+'\')">'+c+' '+SITES[c].length+'</button>';
 }).join('');
